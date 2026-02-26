@@ -1,0 +1,16 @@
+/* html,body{
+  margin:0;
+  padding: 0;
+
+} */
+html{
+  height: 100%;
+}
+body{
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #833AB4;
+  background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(247, 247, 247, 1) 100%, rgba(237, 221, 83, 1) 100%);
+}
